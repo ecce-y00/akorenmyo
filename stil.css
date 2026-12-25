@@ -1,0 +1,200 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* nav{margin-bottom: 0px;} */
+#sayfa{
+    width: 1000px;
+    border: 1px solid black;
+    margin-left: auto;
+    margin-right: auto;
+}
+header{
+    height: 130px;
+    background-color:gold;
+    padding: 25px;
+}
+header img{
+    width: 180px;
+    float: left;
+    position: absolute;
+    z-index: 999;
+}
+header h1, header h2{
+    padding-left: 220px;
+}
+nav{
+    /* height: 50px; */
+    background-color: black;
+    color: rgb(0, 0, 0);
+}
+main h1{font-size: 1.1em;
+margin: 5px 15px;
+text-align: center; overflow-wrap: break-word;
+}
+
+main h2{
+font-size: 0.95em;
+ /* padding: 5px; */
+ margin: 5px 15px;
+ text-align: center;
+  
+}main h3{
+  font-size: 1.3em;
+  margin: 20px 10px;
+}
+main .img{
+  width: 500px;
+  height: 300px;
+  margin: center;
+}
+main .ikonResim{width: 30px;}
+
+main .ikonResim:hover{width: 30px;
+border: 1px solid blue;
+padding: 5px;}
+
+main table{width: 80%;
+border: 1px solid black; 
+ border-collapse: collapse;
+margin: center;} 
+
+main tr, main td{
+  border: 1px solid black;
+  padding: 25px ;
+  margin: center;
+}
+
+main tr:nth-child(even) {background-color:rgb(226, 210, 210)
+}
+
+main{
+    min-height: 800px;
+    background-color: #ffffff;
+    padding: 30px;
+}
+
+main p{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 20px;
+  line-height: 1.5em;
+  margin-bottom: 20px;
+  text-align: justify;
+  text-indent: 50px;
+}
+
+
+main img.bresim{
+  width: 900px;
+  height: 600px;
+  padding: 30px;
+
+}
+main img.kresim{
+  width: 500%;
+  float: left;
+}
+.cerceve{
+  border: 2px solid black;
+}
+
+main .kart{
+  width: 250px;
+  height: 300px;
+  box-sizing: border-box;
+  border-radius: 20px;
+  border: 1px solid black;
+  text-align: center;
+  padding: 10px;
+  display: inline-block;
+  vertical-align: top;
+  float: left;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 20px; background-color: white;
+}
+main .kart:hover{
+  box-shadow:  0 12px 30px rgba(0,0,0,0.18);
+ background-color: gold;}
+main .kart a{
+  text-decoration: none;
+  color: black;
+}
+
+main .kart img{
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0px 0px 50px gray;
+}
+main .kart .unvanAdSoyad
+{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1em;
+  margin: 0px; text-transform: uppercase;
+  text-align: center;
+  text-indent: 0;
+}
+main .kartbolum
+{margin: 0px;
+  font-size: 1em; text-align: center;
+  text-indent: 0;
+}
+main .kart .gorev{ font-size: 1em; margin: 0px;text-align: center;
+  text-indent: 0;  padding-bottom: 15px;
+  border-bottom: 1px solid #e5e7eb; }
+footer{
+   
+    background-color:#0f172a;
+    height: 500px;padding: 15px 60px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  color: #8294bc;
+}
+footer #kutu1{
+   width: 100%;
+   text-align: center;
+  /* padding: 20px 15px ; */
+ 
+}
+footer #kutu1 img{
+    width: 150px;
+}
+
+footer #kutu2{
+   width: calc(50% - 10px);
+     box-sizing: border-box;
+  padding: 30px;
+  background-color: #161c2e;
+  border: 1px solid #262e43;
+  border-radius: 12px;
+  line-height: 1.6em;
+      padding: 25px 50px ;
+}
+footer #kutu3{
+  width: calc(50% - 10px);
+   box-sizing: border-box;
+  padding: 30px;
+  background-color: #161c2e;
+  border: 1px solid #262e43;
+  border-radius: 12px;
+  line-height: 1.6em;
+      padding: 25px 50px ;
+   padding: 30px 10px ;
+}
+footer #kutu3 ul{
+  list-style-type: none; 
+}
+footer #kutu3 li{
+  line-height: 1.2em;
+  border-bottom: 1px dotted red;
+  margin-bottom: 10px;
+}
+body{
+  background-image: url(resimler/background.jpeg);
+  background-size: cover;
+background-attachment: fixed;}
